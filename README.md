@@ -1,20 +1,20 @@
-### Hi there 👋
+[![Hello there, I’m Juanjo Torres. Barcelona’s skyline at night.](./assets/barcelona.svg)](https://jjtorres.dev/en)
 
-I'm Juanjo and I'm a Front-End Developer based in Barcelona, Spain.
+I’m a **full-stack developer in Barcelona** working on **Phemium**, Costaisa’s telemedicine platform. I use TypeScript to build the **NestJS** APIs that handle bookings and the **Angular** interfaces where patients and clinicians meet over video.
 
+### One input, many countries
 
+I built [**ngx-material-intl-tel-input**](https://github.com/juanjotorres90/ngx-material-intl-tel-input) so people can type a phone number the way they’re used to. Pick a country and the Angular Material component handles formatting and validation.
 
-<!--
-**juanjotorres90/juanjotorres90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Try the demo ↗](https://ngx-material-intl-tel-input.vercel.app/) · [Get it on npm](https://www.npmjs.com/package/ngx-material-intl-tel-input)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://jjtorres.dev/en) · [LinkedIn](https://www.linkedin.com/in/juanjotorreslopez/) · [Email](mailto:hello@jjtorres.dev)
+
+<details>
+  <summary>General Kenobi?</summary>
+
+  On [my website](https://jjtorres.dev/en), press <kbd>⌘</kbd> + <kbd>K</kbd> or <kbd>Ctrl</kbd> + <kbd>K</kbd> and type `hello there`.
+
+</details>
