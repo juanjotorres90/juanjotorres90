@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="name description">
+  <title id="name">Hello there, I’m Juanjo Torres.</title>
+  <desc id="description">A cyan moon rises over the Sagrada Família and Torre Glòries on the Barcelona waterfront.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .shimmer { animation: shimmer 4s ease-in-out infinite alternate }
+      .late { animation-delay: -3s }
+      .meteor { animation: fall 13s linear infinite }
+      .sail { animation: drift 28s ease-in-out infinite alternate }
+      .reflection { animation: ripple 4s ease-in-out infinite alternate }
+    }
+    @keyframes shimmer { from { opacity: .35 } to { opacity: 1 } }
+    @keyframes fall {
+      0%, 74% { transform: translate(102px, -54px); opacity: 0 }
+      76% { opacity: 1 }
+      81%, 100% { transform: translate(-78px, 41px); opacity: 0 }
+    }
+    @keyframes drift { from { transform: translateX(0) } to { transform: translateX(-119px) } }
+    @keyframes ripple { to { transform: translateX(5px); opacity: .45 } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="300" rx="20"/></clipPath>
+    <radialGradient id="sky" cx="76%" cy="68%" r="52%" gradientTransform="translate(0 -.68) scale(1 2)">
+      <stop stop-color="#20c8de"/><stop offset=".34" stop-color="#087696"/>
+      <stop offset=".68" stop-color="#0b304c"/><stop offset="1" stop-color="#081120"/>
+    </radialGradient>
+    <linearGradient id="moon" x2="0" y2="1">
+      <stop stop-color="#ecffff"/><stop offset=".6" stop-color="#67e8f9"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#080c14"/><stop offset=".425" stop-color="#080c14" stop-opacity="1"/>
+      <stop offset=".555" stop-color="#080c14" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#115470"/><stop offset="1" stop-color="#081324"/>
+    </linearGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#a5f3fc"/><stop offset="1" stop-color="#a5f3fc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#90d5ff" stroke-opacity=".14"/>
+    </pattern>
+    <pattern id="windows" width="23" height="17" patternUnits="userSpaceOnUse">
+      <path d="M1 1h3m12 0h2M6 6h2m4 0h2m-13 5h2m3 0h2m9 0h2" stroke="#67e8f9" stroke-width="2" opacity=".55"/>
+    </pattern>
+    <path id="star" d="M0-7Q.8-.8 6 0 .8.8 0 7-.8.8-6 0-.8-.8 0-7" fill="#befaff"/>
+    <g id="spire">
+      <path d="M-10 99Q-7 32-2 17l-2-5 2-3-1-3 3-6 3 6-1 3 2 3-2 5Q7 32 10 99Z"/>
+      <path d="M0 24v12m0 4v7m0 4v9m-3 6v14m6-14v14" stroke="#48d9ec" stroke-width="1.7"/>
+    </g>
+    <path id="blocks" d="M370 247v-27h30v-9h19v7h14v-16h9v-9h4v9h8v8h22v-18h12v-4h10v4h5v27h19v-12h14v-11h9v5h19v12h17v-8h8v-9h23v24h30v-12h12v-6h10v6h6v-8h28v18h22v-20h6v-9h10v9h10v-4h12v14h17v4h22v-19h16v6h17v-11h10v6h9v14h18v-6h24v10h19v-12h8v-6h13v6h19v8h24v-10h8v-10h11v10h9v12h22v-7h23v44Z"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="300" fill="url(#sky)"/>
+    <rect width="1000" height="300" fill="url(#grid)"/>
+    <g fill="#c2faff">
+      <path d="M457 112h3v3h-3zm75-82h2v2h-2zm41 101h3v3h-3zm46-51h2v2h-2zm71-47h3v3h-3zm45-15h2v2h-2zm95 11h2v2h-2zm77 46h3v3h-3zm71-30h2v2h-2zm-15 76h2v2h-2z"/>
+      <use class="shimmer" xlink:href="#star" x="482" y="46"/>
+      <use xlink:href="#star" x="655" y="57"/><use class="shimmer late" xlink:href="#star" x="862" y="69"/>
+      <use class="shimmer" xlink:href="#star" x="944" y="35"/>
+      <g class="meteor">
+        <path fill="url(#trail)" d="m554 93 76-40-73 40Z"/>
+        <use xlink:href="#star" x="554" y="93"/>
+      </g>
+    </g>
+    <circle cx="756" cy="139" r="95" fill="url(#moon)"/>
+    <g fill="none" stroke="#a5f3fc" opacity=".24">
+      <circle cx="756" cy="139" r="105"/><circle cx="756" cy="139" r="116" stroke-dasharray="2 6"/>
+    </g>
+    <path fill="#116480" d="M330 213 466 160l33 4 37-14 40 14 18-4 64 25 80-19 65 21 86-25 16 7 76-29 30 4v100H330Z"/>
+    <path fill="#0b435e" d="m343 217 50-26 48-6 31-14 26 12 70-6 82 25 47-11 38 6 85-24 13 3 30-7 80 20 57-16v74H343Z"/>
+    <use xlink:href="#blocks" transform="translate(-60 -10)" fill="#0b334c"/>
+    <use xlink:href="#blocks" transform="translate(-60 -10)" fill="url(#windows)" opacity=".55"/>
+    <!-- Torre Glòries -->
+    <path fill="#0b243e" d="M566 224v-49c0-72 38-79 38 0v49Z"/>
+    <path fill="none" stroke="#29acc6" stroke-width="2" stroke-dasharray="2 4" d="M572 196v-28q0-34 11-42m-4 61v-43m7 39v-58m7 69v-53m6 44v-26"/>
+    <!-- Sagrada Família -->
+    <g fill="#082138">
+      <path d="m714 202 20-65 9 2 11-65h5l12 65 9-2 21 65Z"/>
+      <path d="M754 78V54h5v24m-12-17h19v5h-19z"/>
+      <path d="M756 91v36m-5-13-3 20m13-20 4 21" fill="none" stroke="#3aafc9" stroke-width="2"/>
+      <use xlink:href="#spire" x="729" y="97"/><use xlink:href="#spire" x="784" y="97"/>
+      <path d="M681 224v-35l10-17 13 11 31-29 19 23 23-22 24 31 16-11 12 24v25Z"/>
+    </g>
+    <g fill="#071729">
+      <use xlink:href="#spire" x="699" y="112"/><use xlink:href="#spire" x="718" y="100"/>
+      <use xlink:href="#spire" x="795" y="100"/><use xlink:href="#spire" x="814" y="112"/>
+      <path d="M684 226v-28h27l25-24 6 3 14-41 14 41 6-3 25 24h27v28Z"/>
+      <path fill="#2087a3" d="m752 174 4-21 4 21-4-4zm-7 33q-1-17 11-26 11 9 11 26h-4q0-12-7-19-7 7-7 19z"/>
+    </g>
+    <!-- Waterfront -->
+    <use xlink:href="#blocks" fill="#091a2c"/>
+    <use xlink:href="#blocks" fill="url(#windows)"/>
+    <path fill="#091a2c" d="M932 227q21-63-8-112 50 36 50 112Z"/>
+    <path fill="none" stroke="#21809a" stroke-dasharray="2 4" stroke-width="16" d="M961 213q5-47-17-72"/>
+    <path fill="#071323" d="M351 224h103v-7h28v9h78v-4h26v6h33v-10h32v3h49v-6h38v9h34v-6h11v6h36v-14h26v21h37v-10h45v4h73v26H351Z"/>
+    <path stroke="#72e9fa" stroke-width="2" stroke-dasharray="2 7 3 12 6 3 2 18" d="M430 235h570"/>
+    <path fill="url(#sea)" d="M360 241h640v59H360z"/>
+    <path fill="none" stroke="#4adcf4" opacity=".42" stroke-width="2" d="M470 246h42m7 0h97m8 0h27m10 0h159m8 0h51m15 0h89m-435 7h45m55 0h36m8 0h113m30 0h31m26 0h44m-523 9h70m36 0h46m92 0h14m13 0h62m40 0h18m39 0h21m18 0h53m-475 9h47m81 0h39m53 0h56m56 0h50m16 0h23m-374 10h34m93 0h62m130 0h40m-347 11h65m51 0h24m85 0h29"/>
+    <path class="reflection" stroke="#87f3ff" stroke-width="2" d="M699 245h90m-62 6h69m-87 5h48m-21 5h36m-48 5h17m4 6h31m-37 8h18m-4 10h9"/>
+    <g class="sail">
+      <path d="M921 260h37l-6 5h-24Z" fill="#06101f"/>
+      <path d="M925 258h15v-22Z" fill="#bbf5ff"/>
+      <path d="M943 239v19h11Z" fill="#38bad9"/>
+      <path d="M927 267h23m-18 4h12" stroke="#9de9ff" opacity=".6"/>
+    </g>
+    <rect width="1000" height="300" fill="url(#fade)"/>
+  </g>
+  <!-- Two-line wordmark -->
+  <text x="54" y="51" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="33" fill="#67e8f9">Hello there, I’m</text>
+  <g transform="translate(52 74) scale(1.13 1)" fill="#fafafa" fill-rule="evenodd">
+    <path d="M37 0h22v48q0 29-30 29Q0 77 0 49h22q0 9 7 9 8 0 8-11Z"/>
+    <path d="M66 20h21v29q0 11 9 11 10 0 10-12V20h21v55h-20v-7q-6 9-19 9-22 0-22-24Z"/>
+    <path d="M134 48q0-30 27-30 12 0 18 9v-7h20v55h-20v-7q-6 9-18 9-27 0-27-29Zm21 0q0 12 12 12t12-12q0-13-12-13t-12 13Z"/>
+    <path d="M206 75V20h20v7q6-9 19-9 22 0 22 24v33h-21V46q0-11-9-11-10 0-10 12v28Z"/>
+    <path d="M274 20h21v56q0 24-23 24h-8V83h4q6 0 6-7Z"/>
+    <circle cx="284.5" cy="5" r="11"/>
+    <path d="M301 48q0-30 33-30t33 30q0 29-33 29t-33-29Zm21 0q0 12 12 12t12-12q0-13-12-13t-12 13Z"/>
+    <g transform="translate(0 90)">
+      <path d="M1 0h70v19H47v56H25V19H1Z"/>
+      <path d="M56 48q0-30 33-30t33 30q0 29-33 29T56 48Zm21 0q0 12 12 12t12-12q0-13-12-13T77 48Z"/>
+      <path id="r" d="M128 20h20v10q6-12 23-11v20q-22-2-22 15v21h-21Z"/>
+      <use xlink:href="#r" x="48"/>
+      <path d="M283 53h-42q1 10 13 10 8 0 12-6l17 5q-7 15-30 15-33 0-33-29 0-30 32-30t31 35Zm-42-11h22q-1-10-11-10t-11 10Z"/>
+      <path d="M287 58h20q1 6 11 6 8 0 8-4 0-3-13-5-25-3-25-18 0-19 28-19 29 0 30 18h-20q-1-5-10-5-8 0-8 4 0 3 12 5 27 3 27 18 0 19-30 19-29 0-30-19Z"/>
+      <circle cx="363" cy="65" r="11" fill="#22d3ee"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="197.368" viewBox="0 0 912 180" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title description">
+  <title id="title">ngx-material-intl-tel-input</title>
+  <desc id="description">An Angular template alongside an illustrative preview of British and US phone numbers being formatted and validated.</desc>
+  <style>
+    .us { opacity: 0 }
+    @media (max-width: 580px) {
+      .editor { display: none }
+      .demo { transform: translate(-491px, -32px) scale(1.43) }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .uk { animation: switch 12s step-end infinite }
+      .us { animation: switch 12s step-end -6s infinite }
+      .uk-digits { animation: uk 6s steps(1, end) infinite }
+      .us-digits { animation: us 6s steps(1, end) infinite }
+      .valid { animation: validate 6s ease infinite }
+    }
+    @keyframes switch { 0% { opacity: 1 } 50% { opacity: 0 } }
+    @keyframes validate { 0%, 45%, 98%, 100% { opacity: 0 } 50%, 93% { opacity: 1 } }
+    @keyframes uk {
+      0% { transform: translateX(-206px) } 8% { transform: translateX(-189px) }
+      12% { transform: translateX(-172px) } 16% { transform: translateX(-155px) }
+      20% { transform: translateX(-138px) } 24% { transform: translateX(-104px) }
+      28% { transform: translateX(-87px) } 32% { transform: translateX(-70px) }
+      36% { transform: translateX(-53px) } 40% { transform: translateX(-36px) }
+      44%, 100% { transform: translateX(0) }
+    }
+    @keyframes us {
+      0% { transform: translateX(-206px) } 8% { transform: translateX(-189px) }
+      12% { transform: translateX(-172px) } 16% { transform: translateX(-155px) }
+      20% { transform: translateX(-121px) } 24% { transform: translateX(-104px) }
+      28% { transform: translateX(-87px) } 32% { transform: translateX(-53px) }
+      36% { transform: translateX(-36px) } 40% { transform: translateX(-19px) }
+      44%, 100% { transform: translateX(0) }
+    }
+  </style>
+  <defs>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#113758"/><stop offset="1" stop-color="#0e7080"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#67e8f9" opacity=".27"/>
+    </pattern>
+    <clipPath id="frame"><rect width="912" height="180" rx="16"/></clipPath>
+    <clipPath id="uk-mask"><rect class="uk-digits" x="604" y="65" width="206" height="52"/></clipPath>
+    <clipPath id="us-mask"><rect class="us-digits" x="604" y="65" width="206" height="52"/></clipPath>
+    <clipPath id="flag"><rect x="477" y="77" width="42" height="28" rx="3"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="912" height="180" fill="url(#wash)"/>
+    <rect width="912" height="180" fill="url(#dots)"/>
+    <g class="editor" font-family="'Courier New', monospace" font-size="21">
+      <path d="M0 0h412v180H0z" fill="#0c1421"/>
+      <text x="30" y="40" fill="#a2b9cf" font-size="20">contact.html</text>
+      <path d="M30 53h144" stroke="#22d3ee" stroke-width="2"/>
+      <text x="29" y="90" fill="#72e6f4">&lt;ngx-material-intl-tel-input</text>
+      <text x="55" y="120" fill="#c2afff">fieldControlName<tspan fill="#cbd5e1">=</tspan><tspan fill="#a4ebbc">"phone"</tspan></text>
+      <text x="29" y="150" fill="#72e6f4">/&gt;</text>
+    </g>
+    <g class="demo">
+      <rect x="445" y="51" width="435" height="89" rx="11" fill="#041424" opacity=".28"/>
+      <rect x="445" y="45" width="435" height="88" rx="11" fill="#0c1421" stroke="#67e8f9" stroke-width="2.5"/>
+      <rect x="466" y="30" width="180" height="29" fill="#0c1421" rx="6"/>
+      <text x="477" y="52" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#7ceafa">Phone number</text>
+      <g font-family="'Courier New', monospace" font-size="28" fill="#f1f8ff">
+        <g class="uk">
+          <g clip-path="url(#flag)">
+            <path fill="#123886" d="M477 77h42v28h-42z"/>
+            <path stroke="white" stroke-width="6" d="m477 77 42 28m-42 0 42-28"/>
+            <path stroke="#e53649" stroke-width="2.5" d="m477 77 42 28m-42 0 42-28"/>
+            <path stroke="white" stroke-width="10" d="M498 77v28m-21-14h42"/>
+            <path stroke="#e53649" stroke-width="6" d="M498 77v28m-21-14h42"/>
+          </g>
+          <text x="544" y="100" fill="#b5c8da">+44</text>
+          <text x="604" y="100" textLength="187" lengthAdjust="spacingAndGlyphs" clip-path="url(#uk-mask)">7700 900123</text>
+        </g>
+        <g class="us">
+          <g clip-path="url(#flag)">
+            <path fill="white" d="M477 77h42v28h-42z"/>
+            <path stroke="#e53649" stroke-width="2.2" d="M477 78h42m-42 4.3h42m-42 4.3h42m-42 4.3h42m-42 4.3h42m-42 4.3h42m-42 4.3h42"/>
+            <path fill="#123886" d="M477 77h20v15h-20z"/>
+            <path stroke="white" stroke-width="1.5" stroke-dasharray="1.5 2" d="M479 80h17m-16 3h16m-17 3h17m-16 3h16"/>
+          </g>
+          <text x="544" y="100" fill="#b5c8da">+1</text>
+          <text x="604" y="100" textLength="204" lengthAdjust="spacingAndGlyphs" clip-path="url(#us-mask)">415 555 0136</text>
+        </g>
+      </g>
+      <path fill="#9ebed9" d="M525 88h12l-6 7Z"/>
+      <g class="valid">
+        <circle cx="842" cy="90" r="15" fill="#5eead4"/>
+        <path d="m835 90 5 5 9-10" fill="none" stroke="#042c37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

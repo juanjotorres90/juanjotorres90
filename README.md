@@ -1,20 +1,24 @@
-### Hi there 👋
+[![Hello there, I’m Juanjo Torres. Barcelona’s skyline at night.](./assets/barcelona.svg)](https://jjtorres.dev/en)
 
-I'm Juanjo and I'm a Front-End Developer based in Barcelona, Spain.
+I’m a **full-stack developer in Barcelona**. I mostly use **TypeScript** to build fast, accessible web apps. Sometimes I get a little carried away and turn a single form field into an npm package.
 
+[![My stack — TypeScript, Angular, NestJS, RxJS and Nx](./assets/stack.svg)](https://jjtorres.dev/en/skills)
 
+### Just a phone field, right?
 
-<!--
-**juanjotorres90/juanjotorres90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I built [**ngx-material-intl-tel-input**](https://github.com/juanjotorres90/ngx-material-intl-tel-input) for Angular Material. Pick a country and the field takes care of the dial code, formatting and validation.
 
-Here are some ideas to get you started:
+[![Try the demo. An Angular Material phone field formats and validates a number as you type.](./assets/phone.svg)](https://ngx-material-intl-tel-input.vercel.app/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Try the demo ↗**](https://ngx-material-intl-tel-input.vercel.app/) · [Source](https://github.com/juanjotorres90/ngx-material-intl-tel-input) · [npm](https://www.npmjs.com/package/ngx-material-intl-tel-input)
+
+---
+
+[Portfolio ↗](https://jjtorres.dev/en) · [LinkedIn](https://www.linkedin.com/in/juanjotorreslopez/) · [Email](mailto:hello@jjtorres.dev)
+
+<details>
+  <summary>General Kenobi?</summary>
+
+  On [my website](https://jjtorres.dev/en), press <kbd>⌘</kbd> + <kbd>K</kbd> or <kbd>Ctrl</kbd> + <kbd>K</kbd> and type `hello there`.
+
+</details>
