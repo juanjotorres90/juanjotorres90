@@ -1,16 +1,20 @@
 [![Hello there, I’m Juanjo Torres. Barcelona’s skyline at night.](./assets/barcelona.svg)](https://jjtorres.dev/en)
 
-I’m a **full-stack developer in Barcelona** working on **Phemium**, Costaisa’s telemedicine platform. I use TypeScript to build the **NestJS** APIs that handle bookings and the **Angular** interfaces where patients and clinicians meet over video.
+I’m a **full-stack developer in Barcelona**. I mostly use **TypeScript** to build fast, accessible web apps. Sometimes I get a little carried away and turn a single form field into an npm package.
 
-### One input, many countries
+[![My stack — TypeScript, Angular, NestJS, RxJS and Nx](./assets/stack.svg)](https://jjtorres.dev/en/skills)
 
-I built [**ngx-material-intl-tel-input**](https://github.com/juanjotorres90/ngx-material-intl-tel-input) so people can type a phone number the way they’re used to. Pick a country and the Angular Material component handles formatting and validation.
+### Just a phone field, right?
 
-[Try the demo ↗](https://ngx-material-intl-tel-input.vercel.app/) · [Get it on npm](https://www.npmjs.com/package/ngx-material-intl-tel-input)
+I built [**ngx-material-intl-tel-input**](https://github.com/juanjotorres90/ngx-material-intl-tel-input) for Angular Material. Pick a country and the field takes care of the dial code, formatting and validation.
+
+[![Try the demo. An Angular Material phone field formats and validates a number as you type.](./assets/phone.svg)](https://ngx-material-intl-tel-input.vercel.app/)
+
+[**Try the demo ↗**](https://ngx-material-intl-tel-input.vercel.app/) · [Source](https://github.com/juanjotorres90/ngx-material-intl-tel-input) · [npm](https://www.npmjs.com/package/ngx-material-intl-tel-input)
 
 ---
 
-[Portfolio](https://jjtorres.dev/en) · [LinkedIn](https://www.linkedin.com/in/juanjotorreslopez/) · [Email](mailto:hello@jjtorres.dev)
+[Portfolio ↗](https://jjtorres.dev/en) · [LinkedIn](https://www.linkedin.com/in/juanjotorreslopez/) · [Email](mailto:hello@jjtorres.dev)
 
 <details>
   <summary>General Kenobi?</summary>
